@@ -67,18 +67,6 @@ https://github.com/vijaydeepsinha/harbor
 
 ## 📌 Public Projects
 
-### 🤖 FinBot Chat
-
-AI-powered financial assistant built using modern GenAI and RAG patterns.
-
-- Conversational AI
-- Financial document understanding
-- RAG architecture
-- LangChain integration
-
-🔗 Repository:  
-https://github.com/vijaydeepsinha/finbot-chat
-
 ### 🧑‍💼 HR Copilot
 
 AI-powered HR assistant focused on knowledge retrieval and workflow automation.
@@ -90,6 +78,19 @@ AI-powered HR assistant focused on knowledge retrieval and workflow automation.
 
 🔗 Repository:  
 https://github.com/vijaydeepsinha/hr-copilot
+
+
+### 🤖 FinBot Chat
+
+AI-powered financial assistant built using modern GenAI and RAG patterns.
+
+- Conversational AI
+- Financial document understanding
+- RAG architecture
+- LangChain integration
+
+🔗 Repository:  
+https://github.com/vijaydeepsinha/finbot-chat
 
 ---
 
